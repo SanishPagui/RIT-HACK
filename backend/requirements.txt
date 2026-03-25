@@ -1,0 +1,23 @@
+# FastAPI and server dependencies
+fastapi
+uvicorn
+pydantic
+
+# CORS middleware
+python-multipart
+
+# Firebase dependencies
+firebase-admin
+google-cloud-firestore
+
+# AI and ML dependencies
+torch
+transformers
+sentence-transformers
+chromadb
+numpy
+scikit-learn
+
+# Additional utilities
+python-dateutil
+requests
